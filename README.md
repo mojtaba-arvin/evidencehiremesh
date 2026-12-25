@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# EvidenceHireMesh
+
+Engineering hiring workspace that evaluates candidates through authentic code, project, and portfolio evidence against structured role criteria rather than relying on CV-only screening.
+
+EvidenceHireMesh is a provisional working identity; it is not approved or legally cleared.
+
+## Product overview
+
+The concept supports structured, human-led review of candidate work evidence against role-relevant criteria. A portfolio is incomplete evidence: reviewers must consider contribution context, confidentiality, accessibility, and unequal opportunities to publish work. Hiring decisions remain with accountable people.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+Customer validation, fairness, reviewer consistency, predictive validity, and production readiness have not been established. Architecture, assessment methods, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
